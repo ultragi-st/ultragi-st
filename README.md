@@ -4,7 +4,7 @@ Security tooling, AI agent least-privilege enforcement, and C/C++ systems work.
 
 ## Project
 
-- **[`mcpgov`](https://github.com/ultragi-st/mcpgov)** (`v0.4.2`): offline AI agent & MCP least-privilege firewall — Envelope AEAD Blind Secrets Vault (`mcpgov://secret/<NAME>`), zero-daemon Cross-Server Lethal Trifecta taint breaker, Ed25519-signed audit receipts, Gate 8B runtime prompt-injection/Unicode-Tag guard, offline Agent Skill bundle scanner (`MCP-SKILL-001..005`), 10-client config auditor, and reproducible head-to-head benchmarks (`benchmarks/RESULTS.md`).
+- **[`mcpgov`](https://github.com/ultragi-st/mcpgov)** (`v0.5.0`): offline AI agent, Skill & MCP least-privilege firewall — full setup/hardening/wrapping across the 8 major harnesses (Claude Code, VS Code/Copilot, Cursor, Codex, OpenCode, Gemini CLI, Antigravity, OpenClaw), Envelope AEAD Blind Secrets Vault (`mcpgov://secret/<NAME>`), zero-daemon Cross-Server Lethal Trifecta taint breaker, Ed25519-signed audit receipts, Gate 8B runtime prompt-injection guard, and reproducible head-to-head benchmarks (`benchmarks/RESULTS.md`).
 
 ## Upstream Contributions
 
