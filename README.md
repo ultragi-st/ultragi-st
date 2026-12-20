@@ -4,7 +4,7 @@ Security tooling, AI agent least-privilege enforcement, and C/C++ systems work.
 
 ## Project
 
-- **[`mcpgov`](https://github.com/ultragi-st/mcpgov)** (`v0.2.0`): offline least-privilege auditor across 9 AI coding clients (Claude Code, Cursor, VS Code, Codex, OpenCode, Gemini CLI, Cline, Roo, Windsurf), cryptographic MCP tool-schema lockfile & semantic diff (`lock` / `diff`), and zero-daemon JSON-RPC stdio firewall (`wrap`).
+- **[`mcpgov`](https://github.com/ultragi-st/mcpgov)** (`v0.3.0`): offline AI agent & MCP least-privilege firewall — Envelope AEAD Blind Secrets Vault (`mcpgov://secret/<NAME>`), zero-daemon Cross-Server Lethal Trifecta taint breaker, cryptographic MCP tool-schema lockfiles (`lock` / `diff`), 9-client config auditor, and 1-command `demo` / `doctor` / `setup`.
 
 ## Upstream Contributions
 
